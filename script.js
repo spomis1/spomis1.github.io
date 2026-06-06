@@ -26,7 +26,7 @@ const i18n = {
 
     'about.heading':         'Sobre mí',
     'about.p1': 'Soy Licenciado en Administración con una especialización en Data Science y un perfil híbrido entre Data Engineering, Análisis de Datos y Automatización. Construyo pipelines robustos, transformo datos complejos en información clara y accionable para la toma de decisiones, e integro IA generativa de forma nativa en proyectos reales: desde agentes conversacionales hasta automatizaciones con MCP.',
-    'about.p2': 'Viví casi tres años en Madrid, donde completé mi especialización en Data Science y trabajé en entornos corporativos europeos. Una experiencia que reforzó mi adaptabilidad y mi visión de los datos como herramienta de negocio. Hoy trabajo como Data & Automation Analyst en Accenture asignado a Mercado Pago, combinando ingeniería de datos, análisis de negocio y automatización inteligente.',
+    'about.p2': 'Viví casi tres años en Madrid, donde completé mi especialización en Data Science y trabajé en entornos corporativos europeos. Una experiencia que reforzó mi adaptabilidad y mi visión de los datos como herramienta de negocio. Hoy trabajo como Data & Automation Sr. Analyst en Accenture asignado a Mercado Pago, combinando ingeniería de datos, análisis de negocio y automatización inteligente.',
     'about.p3': 'Me interesa sumarme a equipos y empresas que pongan la tecnología y los datos en el centro. Entornos donde construir, automatizar y decidir con datos sea parte del día a día.',
     'about.card.location':  'Ubicación',
     'about.card.current':   'Empresa actual',
@@ -86,7 +86,7 @@ const i18n = {
 
     'about.heading':         'About me',
     'about.p1': "My background combines Business Administration and Data Science, with a hybrid profile across Data Engineering, Data Analysis, and Automation. I build robust pipelines, turn complex data into clear and actionable insights for decision-making, and natively integrate generative AI into real projects: from conversational agents to MCP-powered automations.",
-    'about.p2': 'I spent nearly three years in Madrid, where I completed my specialization in Data Science and worked in European corporate environments. An experience that strengthened my adaptability and my view of data as a core business tool. Today I work as Data & Automation Analyst at Accenture assigned to Mercado Pago, combining data engineering, business analysis, and intelligent automation.',
+    'about.p2': 'I spent nearly three years in Madrid, where I completed my specialization in Data Science and worked in European corporate environments. An experience that strengthened my adaptability and my view of data as a core business tool. Today I work as Data & Automation Sr. Analyst at Accenture assigned to Mercado Pago, combining data engineering, business analysis, and intelligent automation.',
     'about.p3': "I'm looking to join teams and companies that put technology and data at the center. Environments where building, automating, and deciding with data is part of everyday work.",
     'about.card.location':  'Location',
     'about.card.current':   'Current company',
@@ -142,10 +142,11 @@ const experience = [
     endEs: 'Presente', endEn: 'Present',
     company: 'Accenture | Mercado Pago TMO',
     location: 'Buenos Aires, Argentina',
-    roleEs: 'Data & Automation Analyst',
-    roleEn: 'Data & Automation Analyst',
+    roleEs: 'Data & Automation Sr. Analyst',
+    roleEn: 'Data & Automation Sr. Analyst',
     current: true,
     bulletsEs: [
+      'Ascendido a Sr. Analyst en 05/2026 tras consolidar ownership técnico sobre pipelines de datos, agentes de IA y automatizaciones críticas del equipo.',
       'Participación en el diseño e implementación de pipelines de conciliación financiera automatizados sobre GCP.',
       'Desarrollo de scripts Python y workflows n8n para procesamiento de archivos SFTP/GCS, validaciones de datos y alertas operativas por Slack.',
       'Construcción del AI Support Agent (Claude API + n8n + Slack + Jira + BigQuery + MCP): clasifica consultas, gestiona tickets automáticamente y genera logs para mejora continua.',
@@ -153,6 +154,7 @@ const experience = [
       'Automatización de controles de calidad de datos y generación de reportes HTML operativos.',
     ],
     bulletsEn: [
+      'Promoted to Sr. Analyst in May 2026 after consolidating technical ownership over data pipelines, AI agents, and critical team automations.',
       'Participated in the design and implementation of automated financial reconciliation pipelines on GCP.',
       'Developed Python scripts and n8n workflows for SFTP/GCS file processing, data validations, and Slack operational alerts.',
       'Built the AI Support Agent (Claude API + n8n + Slack + Jira + BigQuery + MCP): classifies queries, automatically manages tickets, and generates logs for continuous improvement.',

@@ -146,7 +146,6 @@ const experience = [
     roleEn: 'Data & Automation Sr. Analyst',
     current: true,
     bulletsEs: [
-      'Ascendido a Sr. Analyst en 05/2026 tras consolidar ownership técnico sobre pipelines de datos, agentes de IA y automatizaciones críticas del equipo.',
       'Participación en el diseño e implementación de pipelines de conciliación financiera automatizados sobre GCP.',
       'Desarrollo de scripts Python y workflows n8n para procesamiento de archivos SFTP/GCS, validaciones de datos y alertas operativas por Slack.',
       'Construcción del AI Support Agent (Claude API + n8n + Slack + Jira + BigQuery + MCP): clasifica consultas, gestiona tickets automáticamente y genera logs para mejora continua.',
@@ -154,7 +153,6 @@ const experience = [
       'Automatización de controles de calidad de datos y generación de reportes HTML operativos.',
     ],
     bulletsEn: [
-      'Promoted to Sr. Analyst in May 2026 after consolidating technical ownership over data pipelines, AI agents, and critical team automations.',
       'Participated in the design and implementation of automated financial reconciliation pipelines on GCP.',
       'Developed Python scripts and n8n workflows for SFTP/GCS file processing, data validations, and Slack operational alerts.',
       'Built the AI Support Agent (Claude API + n8n + Slack + Jira + BigQuery + MCP): classifies queries, automatically manages tickets, and generates logs for continuous improvement.',

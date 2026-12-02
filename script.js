@@ -26,13 +26,13 @@ const i18n = {
 
     'about.heading':         'Sobre mí',
     'about.p1': 'Soy Licenciado en Administración con una especialización en Data Science y un perfil híbrido entre Data Engineering, Análisis de Datos y Automatización. Construyo pipelines robustos, transformo datos complejos en información clara y accionable para la toma de decisiones, e integro IA generativa de forma nativa en proyectos reales: desde agentes conversacionales hasta automatizaciones con MCP.',
-    'about.p2': 'Viví casi tres años en Madrid, donde completé mi especialización en Data Science y trabajé en entornos corporativos europeos. Una experiencia que reforzó mi adaptabilidad y mi visión de los datos como herramienta de negocio. Hoy trabajo como Data & Automation Sr. Analyst en Accenture asignado a Mercado Pago, combinando ingeniería de datos, análisis de negocio y automatización inteligente.',
-    'about.p3': 'Me interesa sumarme a equipos y empresas que pongan la tecnología y los datos en el centro. Entornos donde construir, automatizar y decidir con datos sea parte del día a día.',
+    'about.p2': 'Viví casi tres años en Madrid, donde completé mi especialización en Data Science y trabajé en entornos corporativos europeos. Una experiencia que reforzó mi adaptabilidad y mi visión de los datos como herramienta de negocio. Hoy trabajo en PedidosYa como Payments Optimization Sr Analyst, analizando el rendimiento de los medios de pago en toda Latinoamérica. Antes estuve en Accenture asignado a Mercado Pago, combinando ingeniería de datos, análisis de negocio y automatización inteligente en procesos de conciliación financiera.',
+    'about.p3': 'Me interesan los equipos y las empresas que ponen la tecnología y los datos en el centro. Entornos donde construir, automatizar y decidir con datos sea parte del día a día.',
     'about.card.location':  'Ubicación',
     'about.card.current':   'Empresa actual',
     'about.card.education': 'Educación',
     'about.card.languages': 'Idiomas',
-    'about.card.available': 'Open to',
+    'about.card.available': 'Intereses',
 
     'exp.heading':   'Experiencia',
     'exp.present':   'Presente',
@@ -66,7 +66,7 @@ const i18n = {
     'hobbies.music.desc':  'Me gusta la música y entender cómo funciona su industria. De ahí nació SoundCad.',
 
     'contact.heading': '¿Hablamos?',
-    'contact.sub':     'Estoy abierto a oportunidades en Data Engineering, DataOps y proyectos interesantes. Escribime directamente.',
+    'contact.sub':     'Si querés charlar sobre datos, automatización o proyectos interesantes, escribime directamente.',
 
     'footer.copy': 'Diseñado y construido por Sebastián Pomi',
   },
@@ -86,13 +86,13 @@ const i18n = {
 
     'about.heading':         'About me',
     'about.p1': "My background combines Business Administration and Data Science, with a hybrid profile across Data Engineering, Data Analysis, and Automation. I build robust pipelines, turn complex data into clear and actionable insights for decision-making, and natively integrate generative AI into real projects: from conversational agents to MCP-powered automations.",
-    'about.p2': 'I spent nearly three years in Madrid, where I completed my specialization in Data Science and worked in European corporate environments. An experience that strengthened my adaptability and my view of data as a core business tool. Today I work as Data & Automation Sr. Analyst at Accenture assigned to Mercado Pago, combining data engineering, business analysis, and intelligent automation.',
-    'about.p3': "I'm looking to join teams and companies that put technology and data at the center. Environments where building, automating, and deciding with data is part of everyday work.",
+    'about.p2': 'I spent nearly three years in Madrid, where I completed my specialization in Data Science and worked in European corporate environments. An experience that strengthened my adaptability and my view of data as a core business tool. Today I work at PedidosYa as Payments Optimization Sr Analyst, analyzing the performance of payment methods across Latin America. Before that, I was at Accenture assigned to Mercado Pago, combining data engineering, business analysis, and intelligent automation in financial reconciliation processes.',
+    'about.p3': "I'm drawn to teams and companies that put technology and data at the center. Environments where building, automating, and deciding with data is part of everyday work.",
     'about.card.location':  'Location',
     'about.card.current':   'Current company',
     'about.card.education': 'Education',
     'about.card.languages': 'Languages',
-    'about.card.available': 'Open to',
+    'about.card.available': 'Interests',
 
     'exp.heading':   'Experience',
     'exp.present':   'Present',
@@ -126,7 +126,7 @@ const i18n = {
     'hobbies.music.desc':  'I love music and understanding how the industry works. That\'s where SoundCad came from.',
 
     'contact.heading': "Let's talk",
-    'contact.sub':     "I'm open to opportunities in Data Engineering, DataOps, and interesting projects. Reach out directly.",
+    'contact.sub':     "If you want to talk about data, automation, or interesting projects, reach out directly.",
 
     'footer.copy': 'Designed and built by Sebastián Pomi',
   },
@@ -137,14 +137,35 @@ const i18n = {
 // ============================================================
 const experience = [
   {
+    id: 'pedidosya',
+    period: '11/2026',
+    endEs: 'Presente', endEn: 'Present',
+    company: 'PedidosYa (Delivery Hero)',
+    location: 'Buenos Aires, Argentina',
+    roleEs: 'Payments Optimization Sr Analyst',
+    roleEn: 'Payments Optimization Sr Analyst',
+    current: true,
+    bulletsEs: [
+      'Monitoreo de KPIs de medios de pago en Latinoamérica para detectar desvíos y coordinar acciones con equipos internos y proveedores.',
+      'Análisis de datos con SQL en BigQuery y tableros en Grafana para generar insights orientados a mejorar la aceptación de pagos.',
+      'Medición del impacto de las iniciativas para apoyar la toma de decisiones en cada mercado.',
+    ],
+    bulletsEn: [
+      'Monitoring of payment method KPIs across Latin America to detect deviations and coordinate actions with internal teams and providers.',
+      'Data analysis with SQL in BigQuery and Grafana dashboards to generate insights aimed at improving payment acceptance.',
+      'Measurement of the impact of initiatives to support decision-making in each market.',
+    ],
+    tags: ['Payments', 'SQL', 'BigQuery', 'Grafana', 'Data Analysis'],
+  },
+  {
     id: 'accenture',
     period: '10/2024',
-    endEs: 'Presente', endEn: 'Present',
+    endEs: '11/2026', endEn: '11/2026',
     company: 'Accenture | Mercado Pago TMO',
     location: 'Buenos Aires, Argentina',
     roleEs: 'Data & Automation Sr. Analyst',
     roleEn: 'Data & Automation Sr. Analyst',
-    current: true,
+    current: false,
     bulletsEs: [
       'Participación en el diseño e implementación de pipelines de conciliación financiera automatizados sobre GCP.',
       'Desarrollo de scripts Python y workflows n8n para procesamiento de archivos SFTP/GCS, validaciones de datos y alertas operativas por Slack.',
@@ -384,7 +405,7 @@ const skills = [
   {
     groupKey: 'skills.group.bi',
     color: '#ec4899',
-    pills: ['Power BI', 'Tableau', 'Looker Studio', 'Plotly', 'Seaborn', 'Matplotlib'],
+    pills: ['Power BI', 'Tableau', 'Looker Studio', 'Grafana', 'Plotly', 'Seaborn', 'Matplotlib'],
   },
   {
     groupKey: 'skills.group.ml',

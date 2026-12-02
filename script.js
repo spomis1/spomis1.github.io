@@ -26,7 +26,7 @@ const i18n = {
 
     'about.heading':         'Sobre mí',
     'about.p1': 'Soy Licenciado en Administración con una especialización en Data Science y un perfil híbrido entre Data Engineering, Análisis de Datos y Automatización. Construyo pipelines robustos, transformo datos complejos en información clara y accionable para la toma de decisiones, e integro IA generativa de forma nativa en proyectos reales: desde agentes conversacionales hasta automatizaciones con MCP.',
-    'about.p2': 'Viví casi tres años en Madrid, donde completé mi especialización en Data Science y trabajé en entornos corporativos europeos. Una experiencia que reforzó mi adaptabilidad y mi visión de los datos como herramienta de negocio. Hoy trabajo en PedidosYa como Payments Optimization Sr Analyst, analizando el rendimiento de los medios de pago en toda Latinoamérica. Antes estuve en Accenture asignado a Mercado Pago, combinando ingeniería de datos, análisis de negocio y automatización inteligente en procesos de conciliación financiera.',
+    'about.p2': 'Viví casi tres años en Madrid, donde completé mi especialización en Data Science y trabajé en entornos corporativos europeos. Una experiencia que reforzó mi adaptabilidad y mi visión de los datos como herramienta de negocio. Hoy trabajo en PedidosYa como Payments Optimization Sr Analyst, donde analizo el rendimiento de los medios de pago en toda Latinoamérica combinando ingeniería de datos, análisis de negocio y automatización inteligente.',
     'about.p3': 'Me interesan los equipos y las empresas que ponen la tecnología y los datos en el centro. Entornos donde construir, automatizar y decidir con datos sea parte del día a día.',
     'about.card.location':  'Ubicación',
     'about.card.current':   'Empresa actual',
@@ -86,7 +86,7 @@ const i18n = {
 
     'about.heading':         'About me',
     'about.p1': "My background combines Business Administration and Data Science, with a hybrid profile across Data Engineering, Data Analysis, and Automation. I build robust pipelines, turn complex data into clear and actionable insights for decision-making, and natively integrate generative AI into real projects: from conversational agents to MCP-powered automations.",
-    'about.p2': 'I spent nearly three years in Madrid, where I completed my specialization in Data Science and worked in European corporate environments. An experience that strengthened my adaptability and my view of data as a core business tool. Today I work at PedidosYa as Payments Optimization Sr Analyst, analyzing the performance of payment methods across Latin America. Before that, I was at Accenture assigned to Mercado Pago, combining data engineering, business analysis, and intelligent automation in financial reconciliation processes.',
+    'about.p2': 'I spent nearly three years in Madrid, where I completed my specialization in Data Science and worked in European corporate environments. An experience that strengthened my adaptability and my view of data as a core business tool. Today I work at PedidosYa as Payments Optimization Sr Analyst, where I analyze the performance of payment methods across Latin America, combining data engineering, business analysis, and intelligent automation.',
     'about.p3': "I'm drawn to teams and companies that put technology and data at the center. Environments where building, automating, and deciding with data is part of everyday work.",
     'about.card.location':  'Location',
     'about.card.current':   'Current company',
@@ -385,12 +385,12 @@ const skills = [
   {
     groupKey: 'skills.group.auto',
     color: '#10b981',
-    pills: ['Claude API', 'Claude Code', 'MCP', 'n8n', 'Prompt Engineering', 'Agentic Workflows', 'REST APIs', 'Google Apps Script', 'Webhooks'],
+    pills: ['Claude API', 'Claude Code', 'Gemini CLI', 'MCP', 'n8n', 'Prompt Engineering', 'Agentic Workflows', 'REST APIs', 'Google Apps Script', 'AppSheet', 'Webhooks'],
   },
   {
     groupKey: 'skills.group.data',
     color: '#00d4ff',
-    pills: ['BigQuery', 'GCP', 'Google Cloud Storage', 'ETL/ELT', 'Data Warehousing', 'Data Quality', 'SFTP'],
+    pills: ['BigQuery', 'GCP', 'Google Cloud Storage', 'Dataflow', 'ETL/ELT', 'Data Warehousing', 'Data Quality', 'SFTP'],
   },
   {
     groupKey: 'skills.group.sql',
